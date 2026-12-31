@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Winning Code Group</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;text-align:center;padding:20px;background:#f0f0f0}
+.box{background:white;padding:20px;border-radius:15px}
+input{width:90%;padding:12px;margin:8px;border:1px solid #ccc;border-radius:8px}
+button{background:green;color:white;padding:14px;width:95%;border:none;border-radius:8px;font-size:16px}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Welcome to My Winning Code Group 🙏</h2>
+<p>Joining Fee: <b>R150 once-off</b></p>
+<p>No forcing. Only if you are interested.</p>
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Your Phone Number">
+<button onclick="send()">Send Details on WhatsApp</button>
+<p>After you pay, send proof of payment.</p>
+<p><b>Bank: FNB<br>Account: 63170288146</b></p>
+</div>
+<script>
+function send(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+window.open("https://wa.me/27700000000?text=Hi, I'm interested. My name is "+n+" My number is "+p);
+}
+</script>
+</body>
+</html>
